@@ -1,0 +1,16 @@
+[[story-items]]
+== Story Service (For User)
+
+include::{snippets}/story-controller-test/find-by-id_-success/auto-section.adoc[]
+include::{snippets}/story-controller-test/find-all_-success/auto-section.adoc[]
+
+== Story Service (For Manager)
+include::{snippets}/a_-story-controller-test/create-story_-success/auto-section.adoc[]
+include::{snippets}/a_-story-controller-test/find-story-page_-success/auto-section.adoc[]
+include::{snippets}/a_-story-controller-test/find-story-by-id_-success/auto-section.adoc[]
+include::{snippets}/a_-story-controller-test/delete-story_-success/auto-section.adoc[]
+include::{snippets}/a_-story-controller-test/applies-template_-success/auto-section.adoc[]
+
+
+
+
